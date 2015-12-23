@@ -10,4 +10,4 @@ Welcome to the ipplan-api wiki!
 * [[Zone API]]
 * [[Range API]]
 * [[Subnet API]]
-* [[Addresses API]]
+* [[Address API]]
