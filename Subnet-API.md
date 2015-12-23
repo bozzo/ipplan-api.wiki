@@ -10,6 +10,12 @@ Filter by page size and page number
 
 `GET /api/infras/{infraId}/subnets?size={page_size}&number={page_number}`
 
+Search by ip
+
+`GET /api/infras/{infraId}/subnets?ip={ip_address}`
+
+You can also search by ip and filter by page
+
 Add subnet
 ----------
 
